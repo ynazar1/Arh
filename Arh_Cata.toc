@@ -3,6 +3,7 @@
 ## Author: Biasha and oscarucb wrote it, fans maintained this
 ## Notes: Help you with your excavations with love.
 ## Version: 2.0.8-1115
+## X-Curse-Project-ID: 985193
 ## DefaultState: Enabled
 ## OptionalDeps: GatherMate2, LibDataBroker-1.1, LibDBIcon-1.0
 ## X-Embeds: Ace3, LibDataBroker-1.1, LibDBIcon-1.0
